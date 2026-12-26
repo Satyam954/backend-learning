@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Express Middleware",
+    "content": "app.use(express.json()) body data parse karne ke kaam aata hai.",
+    "category": "backend",
+    "pinned": true
+  },
+  {
+    "id": 2,
+    "title": "React Hooks",
+    "content": "useState, useEffect aur useSearchParams revise karna hai.",
+    "category": "frontend",
+    "pinned": true
+  },
+  {
+    "id": 3,
+    "title": "Grocery List",
+    "content": "Doodh, bread aur anda leke aana hai.",
+    "category": "personal",
+    "pinned": false
+  },
+  {
+    "id": 4,
+    "title": "Git Commands",
+    "content": "git add ., git commit -m 'msg', git push origin main.",
+    "category": "tools",
+    "pinned": false
+  },
+  {
+    "id": 5,
+    "title": "JS Debouncing",
+    "content": "setTimeout aur clearTimeout ka wrapper function banana hai.",
+    "category": "frontend",
+    "pinned": false
+  },
+  {
+    "id": 6,
+    "title": "Exam Prep",
+    "content": "Computer basics aur networking notes padhne hain.",
+    "category": "study",
+    "pinned": true
+  }
+]
