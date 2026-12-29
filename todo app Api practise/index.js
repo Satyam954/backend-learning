@@ -1,10 +1,12 @@
 import express, { json } from "express";
 import crypto from "node:crypto";
 import fs from "node:fs/promises";
+import cors from "cors"
 
 const app = express();
 const PORT = 8000;
 app.use(express.json());
+app.use(cors())
 
 async function getTodosFromFiles() {
     let data = [];
